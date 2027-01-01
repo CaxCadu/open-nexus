@@ -29,5 +29,18 @@
       "Read(./**/.env.production)",
       "Read(./**/.env.*.local)"
     ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PROJECT_DIR}/scripts/aviso-fases.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
   }
 }

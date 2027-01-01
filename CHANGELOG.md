@@ -2,6 +2,12 @@
 
 Uma entrada por PR, a mais nova no topo. O formato está em [docs/ROTEIRO.md](docs/ROTEIRO.md#changelog).
 
+## v0.0.2 — 01/01/2027
+
+- **projeto:** plano em fases em `docs/PLANO.md`, da Fase 0 à versão final, com a situação em `docs/fases.json`.
+- **assistente:** todo agente deve avisar a fase atual e as restantes antes de trabalhar. A regra está em `AGENTS.md` e `CLAUDE.md`, e o Claude Code recebe o aviso ao abrir a sessão.
+- **Fora do app:** nada nesta versão.
+
 ## v0.0.1 — 01/01/2027
 
 - **projeto:** roteiro de atualização, instruções para o assistente, modelo de PR, checagem automática e teste de versão única.
