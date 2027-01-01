@@ -1,0 +1,16 @@
+# Dependências e saída de construção
+node_modules/
+dist/
+build/
+coverage/
+
+# Segredos e configuração local (o exemplo, com valores falsos, vai para o repositório)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Sistema e logs
+*.log
+.DS_Store
+Thumbs.db
