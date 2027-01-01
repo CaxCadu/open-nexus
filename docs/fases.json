@@ -1,0 +1,61 @@
+{
+  "plano": "docs/PLANO.md",
+  "fases": [
+    {
+      "numero": 0,
+      "nome": "Plano e aviso",
+      "estado": "atual",
+      "entrega": "Plano publicado no repositório e aviso obrigatório aos agentes",
+      "porta": "Testes passam; sessão nova do Claude Code e do Codex abre com o aviso"
+    },
+    {
+      "numero": 1,
+      "nome": "Provas de velocidade",
+      "estado": "pendente",
+      "entrega": "Bancada; comparação de voz em pt-BR; leitura de tela e clique em Windows e macOS, sem interface",
+      "porta": "Relatório com tempos reais; dono escolhe o modelo de voz e fixa as metas"
+    },
+    {
+      "numero": 2,
+      "nome": "Base do app",
+      "estado": "pendente",
+      "entrega": "App Electron, barra flutuante, permissões, ouvido e olho ao vivo. Só observa, não age",
+      "porta": "Mostra a fala parcial e o elemento citado nos dois sistemas; 1 hora sem travar"
+    },
+    {
+      "numero": 3,
+      "nome": "Mão e reflexos",
+      "estado": "pendente",
+      "entrega": "Fila de ações, parada imediata, comandos locais. Controle nasce desligado",
+      "porta": "Meta de reflexo e de parada atingida; nenhuma ação após a parada nos testes"
+    },
+    {
+      "numero": 4,
+      "nome": "Via rápida",
+      "estado": "pendente",
+      "entrega": "Contrato Cerebro, chaves Anthropic, OpenAI e OpenRouter, decisão durante a fala, confirmações",
+      "porta": "Conjunto de tarefas passa com cada provedor; correção no meio funciona"
+    },
+    {
+      "numero": 5,
+      "nome": "Assinaturas e via profunda",
+      "estado": "pendente",
+      "entrega": "Codex, plano ChatGPT, Claude Code; tarefas longas em segundo plano",
+      "porta": "Tarefa longa roda, aceita correção e cancela com cada conexão; termos conferidos"
+    },
+    {
+      "numero": 6,
+      "nome": "Segurança e uso real",
+      "estado": "pendente",
+      "entrega": "Apps bloqueados, limite de gasto, histórico local, defesa contra instruções escritas na tela, voz na nuvem opcional",
+      "porta": "Testes de ataque passam; dono usa por uma semana sem ação indevida"
+    },
+    {
+      "numero": 7,
+      "nome": "Versão final",
+      "estado": "pendente",
+      "entrega": "Instaladores assinados para Windows e macOS, atualização, primeiro uso guiado, documentação",
+      "porta": "Instala em máquina limpa nos dois sistemas; dono cria a tag"
+    }
+  ]
+}

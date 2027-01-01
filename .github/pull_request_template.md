@@ -10,6 +10,10 @@
 
 ## 4. Qual o risco e como desfazer?
 
+## 5. A que fase do plano este PR pertence?
+
+<!-- Veja docs/fases.json. Se for de uma fase futura, diga quem autorizou. -->
+
 ---
 
 - [ ] Versão nova e entrada no CHANGELOG

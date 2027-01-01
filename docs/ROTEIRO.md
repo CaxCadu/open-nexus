@@ -1,6 +1,6 @@
 # Roteiro de atualização do open-nexus
 
-Como uma mudança sai do computador de alguém e chega ao uso neste projeto.
+Como uma mudança sai do computador de alguém e chega ao uso neste projeto. O que será construído, e em que ordem, está no [PLANO.md](PLANO.md).
 
 ## Este projeto
 
@@ -27,12 +27,16 @@ Quem criar a primeira aplicação, ambiente, banco ou ação com efeito externo 
 4. Nada vai para uso sem antes ser conferido em homologação.
 5. O que é arriscado ou não se desfaz nasce desligado e é ligado aos poucos.
 
+## Fases do projeto
+
+O projeto avança pelas fases do [PLANO.md](PLANO.md), e a situação fica em [fases.json](fases.json). Uma fase só começa quando a porta da anterior foi cumprida e o dono aceitou. Só o dono decide mudar de fase ou adiantar trabalho de uma fase futura.
+
 ## Quem faz o quê
 
 | Papel | O que faz |
 |---|---|
 | **Autor** (pessoa ou assistente de IA) | Branch, código, testes, versão, CHANGELOG, PR e validação |
-| **Dono** | Revisa, aceita o PR, cria a tag, cuida de segredos e liga o que é arriscado |
+| **Dono** | Revisa, aceita o PR, decide a mudança de fase, cria a tag, cuida de segredos e liga o que é arriscado |
 
 Uma pessoa pode ter os dois papéis. Os passos continuam os mesmos.
 
@@ -115,12 +119,13 @@ A linha **Fora do app** é obrigatória. É por ela que o dono sabe se precisa a
 
 Commit: `tipo(escopo): descrição (vX.Y.Z)`, com os mesmos tipos das branches. O título do PR segue o mesmo formato, porque no squash ele vira o commit da `main`.
 
-Todo PR responde a quatro perguntas, que já vêm no modelo:
+Todo PR responde a cinco perguntas, que já vêm no modelo:
 
 1. O que muda para quem usa?
 2. Como testar em homologação?
 3. O que precisa ser feito fora do app, e antes ou depois do merge?
 4. Qual o risco e como desfazer?
+5. A que fase do plano ele pertence?
 
 ## Checagem automática
 
@@ -181,7 +186,8 @@ Variável, segredo, permissão, tabela, fila ou login novo:
 
 ## Com assistente de IA
 
-- O [`CLAUDE.md`](../CLAUDE.md), na raiz, aponta para este roteiro.
+- O [`CLAUDE.md`](../CLAUDE.md), na raiz, aponta para este roteiro. O [`AGENTS.md`](../AGENTS.md) faz o mesmo para os demais agentes.
+- Todo agente avisa em que fase o projeto está antes de começar. No Claude Code, um gancho em `.claude/settings.json` coloca esse aviso no contexto.
 - Commit, push, PR e merge só quando pedidos.
 - O [`.claude/settings.json`](../.claude/settings.json) faz o Claude Code pedir confirmação nesses quatro e bloqueia tag, release, push para a `main`, segredos e leitura de `.env`. Ele reconhece o texto do comando, então é uma trava contra descuido e não substitui a proteção da `main` no GitHub.
 - Tag, segredo, chave de ação arriscada e envio real são decisões do dono.
