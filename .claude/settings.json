@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(gh pr create *)",
+      "Bash(gh pr merge *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(gh pr create *)",
+      "PowerShell(gh pr merge *)"
+    ],
+    "deny": [
+      "Bash(git tag *)",
+      "Bash(git push * main)",
+      "Bash(git push * HEAD:main)",
+      "Bash(git push * --tags)",
+      "Bash(gh release create *)",
+      "Bash(gh secret *)",
+      "PowerShell(git tag *)",
+      "PowerShell(git push * main)",
+      "PowerShell(git push * HEAD:main)",
+      "PowerShell(git push * --tags)",
+      "PowerShell(gh release create *)",
+      "PowerShell(gh secret *)",
+      "Read(./**/.env)",
+      "Read(./**/.env.local)",
+      "Read(./**/.env.production)",
+      "Read(./**/.env.*.local)"
+    ]
+  }
+}

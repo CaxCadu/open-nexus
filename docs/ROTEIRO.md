@@ -183,4 +183,5 @@ Variável, segredo, permissão, tabela, fila ou login novo:
 
 - O [`CLAUDE.md`](../CLAUDE.md), na raiz, aponta para este roteiro.
 - Commit, push, PR e merge só quando pedidos.
+- O [`.claude/settings.json`](../.claude/settings.json) faz o Claude Code pedir confirmação nesses quatro e bloqueia tag, release, push para a `main`, segredos e leitura de `.env`. Ele reconhece o texto do comando, então é uma trava contra descuido e não substitui a proteção da `main` no GitHub.
 - Tag, segredo, chave de ação arriscada e envio real são decisões do dono.
