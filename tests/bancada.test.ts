@@ -1,11 +1,23 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
 import { percentil, RelogioDeFila } from '../bancada/comum/tempos.ts';
 import { erros, momentos, palavras } from '../bancada/voz/texto.ts';
 import { fimDaFala, lerWav } from '../bancada/voz/wav.ts';
+
+test('a bancada macOS recusa contagem inválida ou plataforma incompatível antes de ler a tela', () => {
+  const roteiro = fileURLToPath(new URL('../bancada/tela/medir-macos.ts', import.meta.url));
+  const execucao = spawnSync(process.execPath, [roteiro, '--clicar', '--vezes', '0'], { encoding: 'utf8' });
+  assert.equal(execucao.status, 1);
+  assert.match(
+    execucao.stderr,
+    process.platform === 'darwin' ? /--vezes exige um inteiro positivo/ : /só roda no macOS/,
+  );
+});
 
 test('percentil devolve um valor medido', () => {
   assert.equal(percentil([30, 10, 20], 50), 20);

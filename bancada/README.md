@@ -10,7 +10,35 @@ npm run bancada:preparar          # modelo escolhido e gravações; "-- --todos"
 npm run bancada:voz               # modelo escolhido; "-- --modelo todos" compara. Feche outros programas antes
 npm run bancada:tela              # só leitura de tela, no Windows
 npm run bancada:tela -- --clicar  # o mouse se move sozinho, só na janela de teste
+# No macOS, copie antes bancada/audios/comandos/ de uma máquina Windows:
+npm run bancada:tela:macos        # só leitura de tela, no macOS
+npm run bancada:tela:macos -- --clicar
 ```
+
+### Preparar o macOS
+
+A bancada do macOS precisa de um Mac físico, Node 26, `npm ci`, Swift e permissão
+de **Acessibilidade** para o terminal ou aplicativo que executa o Node. Esta bancada
+consulta a árvore de acessibilidade, sem capturar imagens da tela. Os comandos falados
+são gerados no Windows pela voz sintética do sistema e não
+são baixados pelo `bancada:preparar` no macOS. Copie o diretório inteiro
+`bancada/audios/comandos/` para o checkout do Mac antes de preparar e medir a voz:
+
+```
+npm ci
+npm run bancada:preparar
+npm run bancada:voz
+npm run bancada:tela:macos -- --clicar
+```
+
+Antes do comando de tela, deixe em foco uma janela sem dados pessoais para a
+medição inicial. Depois deixe a janela da bancada em foco até o fim dos cliques
+e da medição de Esc.
+
+O helper da janela de teste é compilado em um diretório temporário e removido ao fim.
+Ele usa AppKit, tem os mesmos 12 botões da janela Windows e contém um
+`NSSecureTextField` chamado `Campo secreto`. O campo é uma verificação: se ele aparecer
+no retrato de acessibilidade, a medição falha.
 
 ## Voz, no Windows
 
@@ -53,8 +81,30 @@ Os 60 cliques acertaram o botão pedido. Antes de cada um, o programa confere se
 
 Campos de senha são ignorados, e a medição falha se algum for lido.
 
+## Tela, clique e parada, no macOS
+
+O macOS usa `AXUIElement` para ler a janela e `CGEvent` para mouse, teclado e parada.
+Antes de cada clique ou `Esc`, a bancada confirma que a aplicação e a janela esperadas
+continuam em foco. Se outra janela estiver ativa, a ação é recusada.
+
+O comando grava os números em [`resultados/tela-darwin.json`](resultados/tela-darwin.json).
+Preencha a tabela abaixo com o resultado medido no Mac físico; não copie os números do
+Windows nem trate a compilação como medição:
+
+| Medida | Mediana | p95 |
+|---|---:|---:|
+| Ler a janela de teste (elementos) | a medir | a medir |
+| Ler a janela em uso (elementos) | a medir | a medir |
+| Clicar até o botão reagir | a medir | a medir |
+| Apertar Esc até ser percebido | a medir | a medir |
+
+Os resultados de voz do Mac devem ser gerados pelo mesmo `bancada/voz/medir.ts`, usando
+os WAV de comandos copiados do Windows. O arquivo resultante identifica `darwin`, a CPU,
+o modelo, o número de threads, comandos certos, atraso, estabilidade e erro nas
+gravações humanas.
+
 ## Falta para fechar a fase
 
-- Tudo no macOS, em um Mac ([#3](https://github.com/CaxCadu/open-nexus/issues/3)).
+- Preencher e revisar os números do macOS em um Mac ([#3](https://github.com/CaxCadu/open-nexus/issues/3)).
 - Comandos ditos por pessoas no microfone.
 - O dono fixar as metas.
