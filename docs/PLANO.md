@@ -8,6 +8,7 @@ O open-nexus será um mini app para Windows e macOS que controla o computador po
 
 **Decisões do dono**
 - Construir do zero, em **TypeScript**, usando bibliotecas abertas nas partes de sistema.
+- **Uso não comercial.** O open-nexus não será vendido.
 - **Tudo local, na máquina da pessoa.** Sem servidor próprio, sem AWS e sem conta do open-nexus. Configurações e histórico ficam no computador.
 - Voz processada no computador por padrão. Voz na nuvem entra depois, como opção.
 - Conectar por Claude Code, Codex, plano ChatGPT ou chave de API (OpenAI, Anthropic, OpenRouter).
@@ -80,7 +81,7 @@ Todas implementam o mesmo contrato `Cerebro`: receber contexto, devolver ações
 
 - **Electron com TypeScript** na interface e no núcleo. Cada parte pesada (voz, tela, entrada) roda em processo próprio, para uma não atrasar a outra.
 - **Acesso ao sistema:** UI Automation e SendInput no Windows; AXUIElement e CGEvent no macOS, por bibliotecas chamadas do TypeScript. Se a Fase 1 mostrar que alguma não atinge a meta, entra um auxiliar nativo pequeno só para aquela parte, com aceite do dono.
-- **Voz local:** `sherpa-onnx` como primeiro candidato. Ainda não há confirmação de um modelo com texto parcial em português do Brasil, então a Fase 1 compara opções antes de escolher.
+- **Voz local:** `sherpa-onnx` com o modelo `stt_pt_fastconformer_hybrid_large_pc`, escolhido pelo dono na Fase 1. A licença dele só permite uso não comercial. Comparação e tempos em [`bancada/README.md`](../bancada/README.md).
 - **Chaves:** só cifradas pelo cofre do sistema, com o armazenamento seguro do Electron. Nunca em texto aberto ou log.
 - **Preparar a máquina:** Node 26. Para a parte de macOS é preciso um Mac para testes reais.
 

@@ -2,6 +2,13 @@
 
 Uma entrada por PR, a mais nova no topo. O formato está em [docs/ROTEIRO.md](docs/ROTEIRO.md#changelog).
 
+## v0.0.3 — 01/01/2027
+
+- **projeto:** começa a Fase 1. A bancada mede voz em português, leitura de tela, clique e parada no Windows; os resultados estão em `bancada/README.md`.
+- **voz:** modelo local escolhido, com licença só para uso não comercial.
+- **checagem:** os testes e a construção também rodam no Windows e no macOS.
+- **Fora do app:** depois do merge, no GitHub: exigir também as verificações "Sistemas (windows-latest)" e "Sistemas (macos-latest)" na `main`.
+
 ## v0.0.2 — 01/01/2027
 
 - **projeto:** plano em fases em `docs/PLANO.md`, da Fase 0 à versão final, com a situação em `docs/fases.json`.

@@ -1,0 +1,31 @@
+{
+  "maquina": {
+    "cpu": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+    "sistema": "win32"
+  },
+  "lerJanelaDeTesteMs": {
+    "elementos": 19,
+    "mediana": 82.4,
+    "p95": 118.7
+  },
+  "lerJanelaEmUsoMs": {
+    "elementos": 235,
+    "mediana": 123.7,
+    "p95": 155.9
+  },
+  "campoDeSenhaIgnorado": true,
+  "clique": {
+    "tentativas": 60,
+    "certos": 60,
+    "recusados": 0,
+    "ateOBotaoReagirMs": {
+      "mediana": 16.6,
+      "p95": 19.4
+    }
+  },
+  "escPercebidoMs": {
+    "tentativas": 60,
+    "mediana": 15.4,
+    "p95": 16.1
+  }
+}

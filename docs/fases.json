@@ -4,14 +4,14 @@
     {
       "numero": 0,
       "nome": "Plano e aviso",
-      "estado": "atual",
+      "estado": "concluida",
       "entrega": "Plano publicado no repositório e aviso obrigatório aos agentes",
       "porta": "Testes passam; sessão nova do Claude Code e do Codex abre com o aviso"
     },
     {
       "numero": 1,
       "nome": "Provas de velocidade",
-      "estado": "pendente",
+      "estado": "atual",
       "entrega": "Bancada; comparação de voz em pt-BR; leitura de tela e clique em Windows e macOS, sem interface",
       "porta": "Relatório com tempos reais; dono escolhe o modelo de voz e fixa as metas"
     },

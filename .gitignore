@@ -14,3 +14,7 @@ coverage/
 *.log
 .DS_Store
 Thumbs.db
+
+# Modelos e gravações da bancada: grandes e baixados por script
+bancada/modelos/
+bancada/audios/
