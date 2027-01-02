@@ -2,6 +2,14 @@
 
 Uma entrada por PR, a mais nova no topo. O formato está em [docs/ROTEIRO.md](docs/ROTEIRO.md#changelog).
 
+## v0.0.4 — 02/01/2027
+
+- **bancada:** adiciona leitura de tela, clique e parada no macOS com AXUIElement e CGEvent, além da janela de teste nativa em Swift/AppKit.
+- **voz:** documenta a cópia dos comandos gerados no Windows para a medição local no Mac.
+- **checagem:** adiciona o comando `bancada:tela:macos` e mantém o campo de senha fora dos retratos.
+- **assistente:** explicita que o aviso de fases também vale para uma saudação na primeira mensagem.
+- **Fora do app:** permitir Acessibilidade no Mac, copiar os áudios do Windows, executar as medições, registrar os resultados e obter o aceite do dono para as metas da Fase 1.
+
 ## v0.0.3 — 01/01/2027
 
 - **projeto:** começa a Fase 1. A bancada mede voz em português, leitura de tela, clique e parada no Windows; os resultados estão em `bancada/README.md`.

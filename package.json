@@ -1,6 +1,6 @@
 {
   "name": "open-nexus",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -14,7 +14,8 @@
     "build": "tsc",
     "bancada:preparar": "node bancada/preparar.ts",
     "bancada:voz": "node bancada/voz/medir.ts",
-    "bancada:tela": "node bancada/tela/medir-windows.ts"
+    "bancada:tela": "node bancada/tela/medir-windows.ts",
+    "bancada:tela:macos": "node bancada/tela/medir-macos.ts"
   },
   "dependencies": {
     "koffi": "^3.6.0",
