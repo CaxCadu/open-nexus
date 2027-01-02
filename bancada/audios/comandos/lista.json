@@ -1,0 +1,215 @@
+[
+    {
+        "arquivo":  "00.wav",
+        "texto":  "para",
+        "inicios":  [
+                        100
+                    ]
+    },
+    {
+        "arquivo":  "01.wav",
+        "texto":  "desce a página",
+        "inicios":  [
+                        94.125,
+                        540,
+                        634.9375
+                    ]
+    },
+    {
+        "arquivo":  "02.wav",
+        "texto":  "sobe um pouco",
+        "inicios":  [
+                        100,
+                        535.625,
+                        708.125
+                    ]
+    },
+    {
+        "arquivo":  "03.wav",
+        "texto":  "clica em salvar",
+        "inicios":  [
+                        100,
+                        560,
+                        683.5625
+                    ]
+    },
+    {
+        "arquivo":  "04.wav",
+        "texto":  "abre o navegador",
+        "inicios":  [
+                        103.5625,
+                        503.0625,
+                        558.375
+                    ]
+    },
+    {
+        "arquivo":  "05.wav",
+        "texto":  "fecha essa janela",
+        "inicios":  [
+                        100,
+                        660,
+                        974.625
+                    ]
+    },
+    {
+        "arquivo":  "06.wav",
+        "texto":  "volta para a tela anterior",
+        "inicios":  [
+                        100,
+                        622.4375,
+                        893.3125,
+                        992.875,
+                        1399.9375
+                    ]
+    },
+    {
+        "arquivo":  "07.wav",
+        "texto":  "clica no botão de enviar",
+        "inicios":  [
+                        100,
+                        540,
+                        675.25,
+                        1126.9375,
+                        1291.8125
+                    ]
+    },
+    {
+        "arquivo":  "08.wav",
+        "texto":  "seleciona o segundo item da lista",
+        "inicios":  [
+                        102.0625,
+                        960,
+                        1021.125,
+                        1632.625,
+                        1978.3125,
+                        2140
+                    ]
+    },
+    {
+        "arquivo":  "09.wav",
+        "texto":  "copia esse texto e cola no documento",
+        "inicios":  [
+                        97.5625,
+                        607.25,
+                        950,
+                        1550,
+                        1646.5625,
+                        2010.8125,
+                        2162
+                    ]
+    },
+    {
+        "arquivo":  "10.wav",
+        "texto":  "não, o outro",
+        "inicios":  [
+                        100,
+                        710,
+                        848.25
+                    ]
+    },
+    {
+        "arquivo":  "11.wav",
+        "texto":  "pesquisa restaurante perto de casa",
+        "inicios":  [
+                        97.5625,
+                        782.875,
+                        1722.625,
+                        2206.4375,
+                        2385.1875
+                    ]
+    },
+    {
+        "arquivo":  "12.wav",
+        "texto":  "abre a pasta de documentos",
+        "inicios":  [
+                        103.5625,
+                        505.5,
+                        593.9375,
+                        1133,
+                        1293.75
+                    ]
+    },
+    {
+        "arquivo":  "13.wav",
+        "texto":  "escreve que eu chego às três horas",
+        "inicios":  [
+                        97.125,
+                        779.375,
+                        928.5625,
+                        1088.75,
+                        1549.8125,
+                        1782.6875,
+                        2127.4375
+                    ]
+    },
+    {
+        "arquivo":  "14.wav",
+        "texto":  "muda para a próxima aba",
+        "inicios":  [
+                        100,
+                        589.75,
+                        870.25,
+                        960,
+                        1631.5625
+                    ]
+    },
+    {
+        "arquivo":  "15.wav",
+        "texto":  "aumenta o volume",
+        "inicios":  [
+                        100,
+                        695.6875,
+                        760
+                    ]
+    },
+    {
+        "arquivo":  "16.wav",
+        "texto":  "cancela isso",
+        "inicios":  [
+                        97.5625,
+                        778.1875
+                    ]
+    },
+    {
+        "arquivo":  "17.wav",
+        "texto":  "clica no campo de busca e digita relatório de vendas",
+        "inicios":  [
+                        97.5625,
+                        540,
+                        696.125,
+                        1176.8125,
+                        1338.3125,
+                        1922.4375,
+                        2028.1875,
+                        2600,
+                        3396.6875,
+                        3563.3125
+                    ]
+    },
+    {
+        "arquivo":  "18.wav",
+        "texto":  "minimiza tudo e abre a calculadora",
+        "inicios":  [
+                        97,
+                        790,
+                        1300,
+                        1436,
+                        1837.0625,
+                        1908.1875
+                    ]
+    },
+    {
+        "arquivo":  "19.wav",
+        "texto":  "responde que a reunião foi confirmada para amanhã",
+        "inicios":  [
+                        97.6875,
+                        904.3125,
+                        1052.125,
+                        1112.375,
+                        1726.75,
+                        1986.1875,
+                        2860,
+                        3137.4375
+                    ]
+    }
+]
