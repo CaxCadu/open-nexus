@@ -89,7 +89,7 @@ Todas implementam o mesmo contrato `Cerebro`: receber contexto, devolver ações
 app/            interface (barra flutuante, conexões, permissões)
 nucleo/         ouvido, olho, cerebro, mao, sincronia
   plataforma/   windows e macos atrás do mesmo contrato
-conexoes/       um adaptador por provedor
+conexoes/       um adaptador por provedor (a partir da Fase 4)
 bancada/        gravações, telas simuladas e medição de tempo
 docs/           PLANO.md, fases.json, ROTEIRO.md
 ```

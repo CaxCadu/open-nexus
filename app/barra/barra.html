@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'" />
+    <title>open-nexus</title>
+    <link rel="stylesheet" href="barra.css" />
+  </head>
+  <body data-estado="parado">
+    <main>
+      <button id="microfone" type="button" aria-pressed="false" aria-label="Ligar o microfone">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-5a3.5 3.5 0 0 0-7 0v5A3.5 3.5 0 0 0 12 15Zm-6-3.5a6 6 0 0 0 12 0M12 17.5V21" /></svg>
+      </button>
+      <section>
+        <p id="texto"><span id="estavel"></span> <span id="provisorio"></span></p>
+        <p id="citado"></p>
+      </section>
+      <aside>
+        <button id="sair" type="button" aria-label="Fechar o open-nexus">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17" /></svg>
+        </button>
+        <span id="modo" title="Nesta versão o app não clica nem digita">Só observa</span>
+      </aside>
+    </main>
+    <script type="module" src="barra.js"></script>
+  </body>
+</html>

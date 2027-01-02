@@ -1,4 +1,4 @@
-// O pacote não traz tipos. Aqui fica só o que a bancada usa.
+// O pacote não traz tipos. Aqui fica só o que o projeto usa.
 declare module 'sherpa-onnx-node' {
   interface Trecho {
     samples: Float32Array;
@@ -21,6 +21,13 @@ declare module 'sherpa-onnx-node' {
     decode(fluxo: Fluxo): void;
     getResult(fluxo: Fluxo): { text: string };
   }
-  const sherpa: { OnlineRecognizer: typeof OnlineRecognizer; OfflineRecognizer: typeof OfflineRecognizer };
+  class Vad {
+    constructor(config: object, segundosGuardados: number);
+    acceptWaveform(amostras: Float32Array): void;
+    isEmpty(): boolean;
+    isDetected(): boolean;
+    pop(): void;
+  }
+  const sherpa: { OnlineRecognizer: typeof OnlineRecognizer; OfflineRecognizer: typeof OfflineRecognizer; Vad: typeof Vad };
   export default sherpa;
 }

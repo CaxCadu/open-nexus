@@ -8,7 +8,7 @@ Como uma mudança sai do computador de alguém e chega ao uso neste projeto. O q
 |---|---|
 | Dono | Carlos Andrade (`CaxCadu` no GitHub) |
 | Repositório | Público: tudo o que é enviado pode ser lido por qualquer pessoa |
-| Rodar na máquina | Ainda não há aplicação. Preparar: Node 26 e `npm ci`. A bancada de medição está em [`bancada/`](../bancada/README.md) |
+| Rodar na máquina | Node 26, `npm ci`, `npm run app:preparar` (baixa o modelo de voz) e `npm start`. Para medir sem microfone: `npm run app:ensaio -- --segundos=60`. A bancada está em [`bancada/`](../bancada/README.md) |
 | Testar e construir | `npm run checar` (testes e construção) e `npm run segredos` (precisa do Docker aberto) |
 | Onde a versão aparece | `package.json`, `package-lock.json` e o topo do `CHANGELOG.md`; `tests/versao.test.js` confere |
 | Homologação | A definir |

@@ -2,15 +2,30 @@
   "compilerOptions": {
     "target": "esnext",
     "module": "nodenext",
-    "types": ["node"],
+    "types": [
+      "node"
+    ],
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
     "erasableSyntaxOnly": true,
     "verbatimModuleSyntax": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "lib": [
+      "esnext",
+      "dom",
+      "dom.iterable"
+    ]
   },
-  "include": ["bancada/**/*.ts", "tests/**/*.ts"],
-  "exclude": ["bancada/modelos", "bancada/audios"]
+  "include": [
+    "app/**/*.ts",
+    "nucleo/**/*.ts",
+    "bancada/**/*.ts",
+    "tests/**/*.ts"
+  ],
+  "exclude": [
+    "bancada/modelos",
+    "bancada/audios"
+  ]
 }
