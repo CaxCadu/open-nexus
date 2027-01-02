@@ -8,7 +8,7 @@ Como uma mudança sai do computador de alguém e chega ao uso neste projeto. O q
 |---|---|
 | Dono | Carlos Andrade (`CaxCadu` no GitHub) |
 | Repositório | Público: tudo o que é enviado pode ser lido por qualquer pessoa |
-| Rodar na máquina | A definir: ainda não há aplicação. Preparar: Node 26 e `npm ci` |
+| Rodar na máquina | Ainda não há aplicação. Preparar: Node 26 e `npm ci`. A bancada de medição está em [`bancada/`](../bancada/README.md) |
 | Testar e construir | `npm run checar` (testes e construção) e `npm run segredos` (precisa do Docker aberto) |
 | Onde a versão aparece | `package.json`, `package-lock.json` e o topo do `CHANGELOG.md`; `tests/versao.test.js` confere |
 | Homologação | A definir |
@@ -129,15 +129,14 @@ Todo PR responde a cinco perguntas, que já vêm no modelo:
 
 ## Checagem automática
 
-Três verificações em todo PR, sem publicar nada (`.github/workflows/checagem.yml`):
+Quatro verificações em todo PR, sem publicar nada (`.github/workflows/checagem.yml`):
 
 | Verificação | O que pega |
 |---|---|
 | Segredos | Senha, token ou chave dentro do código |
 | Testes | Comportamento quebrado e versões diferentes |
 | Construção | Erro de tipos, de dependências ou de montagem |
-
-Por enquanto a Construção só confere a instalação das dependências. O primeiro PR com código cria o script `build` e torna essa etapa obrigatória.
+| Sistemas | O que só quebra no Windows ou no macOS |
 
 Se falhar, corrija na mesma branch e envie de novo. Se um segredo já foi enviado, apagar não basta: ele precisa ser trocado.
 

@@ -1,0 +1,41 @@
+{
+  "modelo": "fastconformer-pt",
+  "modo": "repetido",
+  "threads": 4,
+  "idioma": "pt-BR",
+  "maquina": {
+    "cpu": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+    "sistema": "win32"
+  },
+  "comandos": {
+    "total": 20,
+    "certos": 19,
+    "palavraAteTextoMs": {
+      "mediana": 162,
+      "p95": 447
+    },
+    "palavraAteEstavelMs": {
+      "mediana": 168,
+      "p95": 566
+    },
+    "usoDoTempoReal": {
+      "mediana": 0.64,
+      "p95": 0.75
+    },
+    "falhas": [
+      {
+        "dito": "abre o navegador",
+        "ouvido": "Abra o navegador."
+      }
+    ]
+  },
+  "vozHumana": {
+    "gravacoes": 30,
+    "palavras": 634,
+    "erroPorPalavra": 5.7,
+    "usoDoTempoReal": {
+      "mediana": 0.05,
+      "p95": 0.06
+    }
+  }
+}

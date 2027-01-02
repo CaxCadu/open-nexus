@@ -1,0 +1,36 @@
+{
+  "modelo": "nemotron-560ms",
+  "modo": "fluxo",
+  "threads": 4,
+  "idioma": "pt-BR",
+  "maquina": {
+    "cpu": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+    "sistema": "win32"
+  },
+  "comandos": {
+    "total": 20,
+    "certos": 20,
+    "palavraAteTextoMs": {
+      "mediana": 710,
+      "p95": 1122
+    },
+    "palavraAteEstavelMs": {
+      "mediana": 710,
+      "p95": 1122
+    },
+    "usoDoTempoReal": {
+      "mediana": 0.41,
+      "p95": 0.45
+    },
+    "falhas": []
+  },
+  "vozHumana": {
+    "gravacoes": 30,
+    "palavras": 634,
+    "erroPorPalavra": 5,
+    "usoDoTempoReal": {
+      "mediana": 0.43,
+      "p95": 0.6
+    }
+  }
+}

@@ -58,6 +58,22 @@ jobs:
         with:
           node-version-file: .nvmrc
       - run: npm ci
-      # Ainda não há o que construir. Quando existir código, criar o script
-      # "build" no package.json e tirar o --if-present daqui.
-      - run: npm run build --if-present
+      - run: npm run build
+
+  sistemas:
+    name: Sistemas (${{ matrix.sistema }})
+    runs-on: ${{ matrix.sistema }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        sistema: [windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npm run checar
