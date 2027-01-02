@@ -15,6 +15,6 @@ coverage/
 .DS_Store
 Thumbs.db
 
-# Modelos e gravações da bancada: grandes e baixados por script
+# Modelos e gravações: grandes e baixados por script
 bancada/modelos/
 bancada/audios/

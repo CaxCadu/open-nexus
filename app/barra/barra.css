@@ -1,0 +1,135 @@
+:root {
+  --fundo: #17191c;
+  --relevo: #262a2f;
+  --relevo-forte: #31363c;
+  --borda: #34383e;
+  --texto: #f3f4f5;
+  --apagado: #a3a9b1;
+  --ouvindo: #ff6b4a;
+  --citado: #ffc24a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  padding: 6px;
+  overflow: hidden;
+  color: var(--texto);
+  font: 15px/1.35 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+  user-select: none;
+}
+
+main {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  height: 100%;
+  padding: 12px 14px 12px 20px;
+  background: var(--fundo);
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  -webkit-app-region: drag;
+}
+
+button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+
+svg {
+  width: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#microfone {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  background: var(--relevo);
+  border-radius: 50%;
+  /* O anel cresce com o volume: mostra que o microfone está mesmo captando. */
+  box-shadow: 0 0 0 calc(var(--volume, 0) * 10px) rgb(255 107 74 / 35%);
+}
+
+#microfone:hover {
+  background: var(--relevo-forte);
+}
+
+[data-estado='ouvindo'] #microfone {
+  color: #1b0d09;
+  background: var(--ouvindo);
+}
+
+[data-estado='preparando'] #microfone {
+  opacity: 0.55;
+}
+
+section {
+  flex: 1;
+  min-width: 0;
+}
+
+#texto {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 17px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+#provisorio,
+.recado {
+  color: var(--apagado);
+}
+
+#citado {
+  overflow: hidden;
+  color: var(--citado);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+aside {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 100%;
+}
+
+#sair {
+  width: 28px;
+  height: 28px;
+  color: var(--apagado);
+  border-radius: 8px;
+}
+
+#sair:hover {
+  color: var(--texto);
+  background: var(--relevo-forte);
+}
+
+#sair svg {
+  width: 18px;
+}
+
+#modo {
+  color: var(--apagado);
+  font-size: 12px;
+}

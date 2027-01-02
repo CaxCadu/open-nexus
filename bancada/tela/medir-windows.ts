@@ -10,11 +10,12 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { Worker } from 'node:worker_threads';
 import { percentil } from '../comum/tempos.ts';
-import { apertarEsc, clicar, janelaDaFrente, moverMouse, Olho, posicaoDoMouse } from './windows.ts';
+import { OlhoDoWindows } from '../../nucleo/olho/windows.ts';
+import { apertarEsc, clicar, janelaDaFrente, moverMouse, posicaoDoMouse } from './windows.ts';
 
 const { values: op } = parseArgs({ options: { clicar: { type: 'boolean', default: false }, vezes: { type: 'string', default: '60' } } });
 const vezes = Number(op.vezes);
-const olho = new Olho();
+const olho = new OlhoDoWindows();
 const resumo = (v: number[]) => ({ mediana: Number(percentil(v, 50).toFixed(1)), p95: Number(percentil(v, 95).toFixed(1)) });
 
 function cronometrar<T>(tempos: number[], acao: () => T): T {
@@ -25,7 +26,7 @@ function cronometrar<T>(tempos: number[], acao: () => T): T {
 }
 
 // A janela que estava em uso serve de exemplo de app real. Só contagem e tempo são guardados.
-const emUso = janelaDaFrente();
+const emUso = BigInt(janelaDaFrente());
 const leituraReal: number[] = [];
 let elementosReais = 0;
 for (let i = 0; i < 20; i++) elementosReais = cronometrar(leituraReal, () => olho.retrato(emUso)).length;
@@ -49,7 +50,8 @@ try {
   let elementos = olho.retrato(janela);
   for (let i = 0; i < 20; i++) elementos = cronometrar(leitura, () => olho.retrato(janela));
   const BOTAO = 50000;
-  const botoes = elementos.filter((e) => e.tipo === BOTAO && e.altura >= 40);
+  // Os botões da barra de título são quase quadrados; os da janela de teste, compridos.
+  const botoes = elementos.filter((e) => e.tipo === BOTAO && e.largura >= 3 * e.altura);
   if (botoes.length !== 12) throw new Error(`esperados 12 botões, lidos ${botoes.length}`);
   if (elementos.some((e) => e.nome === 'Campo secreto')) throw new Error('o campo de senha foi lido');
 

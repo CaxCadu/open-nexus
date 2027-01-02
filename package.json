@@ -1,6 +1,6 @@
 {
   "name": "open-nexus",
-  "version": "0.0.3",
+  "version": "0.1.0",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -11,10 +11,13 @@
     "test": "node --test",
     "segredos": "docker run --rm -v .:/repo ghcr.io/gitleaks/gitleaks:v8.30.1 git /repo --redact --verbose",
     "checar": "npm test && npm run build",
-    "build": "tsc",
+    "build": "tsc && node app/construir.ts",
     "bancada:preparar": "node bancada/preparar.ts",
     "bancada:voz": "node bancada/voz/medir.ts",
-    "bancada:tela": "node bancada/tela/medir-windows.ts"
+    "bancada:tela": "node bancada/tela/medir-windows.ts",
+    "start": "node app/construir.ts && electron .",
+    "app:preparar": "node app/preparar.ts",
+    "app:ensaio": "node app/construir.ts && electron . --ensaio"
   },
   "dependencies": {
     "koffi": "^3.6.0",
@@ -22,6 +25,9 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "electron": "^45.8.3",
+    "esbuild": "^0.28.2",
     "typescript": "^7.1.2"
-  }
+  },
+  "main": "dist/principal.js"
 }
